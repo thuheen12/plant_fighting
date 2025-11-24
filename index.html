@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sky Destruction</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <div class="hud-row">
+        <div class="energy-bar">
+          <div class="energy-fill" id="energy-fill"></div>
+        </div>
+        <div class="cooldowns" id="cooldowns"></div>
+      </div>
+      <div class="instructions">
+        Mũi tên để di chuyển · Giữ Chuột trái hoặc Space để bắn · Skill: Q / Shift+W / E / R / Shift+R
+      </div>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <script type="module" src="src/game.js"></script>
+  </body>
+</html>
+
